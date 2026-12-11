@@ -12,6 +12,7 @@
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
     <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" />
     <PackageReference Include="StackExchange.Redis" />
+    <PackageReference Include="System.IO.Hashing" />
   </ItemGroup>
 
 </Project>
