@@ -43,6 +43,6 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageVersion>
     <!-- Test -->
-    <PackageVersion Include="TUnit" Version="1.90.4" />
+    <PackageVersion Include="TUnit" Version="1.91.2" />
   </ItemGroup>
 </Project>
